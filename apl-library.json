@@ -1,20 +1,20 @@
 {
-  "name": "influxdb",
-  "package": "influxdb",
-  "version": "1.0.0",
-  "title": "مكتبة influxdb — مكتبة influxdb للغة APL للغة APL",
-  "description": "مكتبة influxdb للغة APL. كلمات عربية للغة APL تلف حزمة influxdb.",
-  "entry": "influxdb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "influxdb"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "influxdb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-influxdb"
+ "name": "influxdb",
+ "package": "influxdb",
+ "version": "1.0.0",
+ "title": "مكتبة influxdb للغة APL",
+ "description": "مكتبة influxdb للغة APL. كلمات عربية للغة APL تلف حزمة influxdb.",
+ "entry": "influxdb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "influxdb"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "influxdb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-influxdb"
 }
